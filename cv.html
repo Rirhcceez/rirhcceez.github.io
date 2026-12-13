@@ -31,23 +31,24 @@
     display: grid; grid-template-columns: 63mm 1fr; overflow: hidden; }
 
   /* Sidebar */
-  aside { background: #0f172a; color: #e6ecf7; padding: 13mm 7mm 10mm 8.5mm; position: relative; }
+  aside { background: #0f172a; color: #e6ecf7; padding: 10mm 7mm 8mm 8.5mm; position: relative; }
   aside::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3.5mm; background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
   .mark { width: 13mm; height: 13mm; border-radius: 3.5mm; display: grid; place-items: center; font-weight: 800; font-size: 13pt; color: #fff;
-    background: linear-gradient(135deg, var(--accent), var(--accent-2)); margin-bottom: 6mm; }
-  aside h3 { font-size: 7.6pt; letter-spacing: .14em; text-transform: uppercase; color: #7fb0ff; margin: 5.5mm 0 2.6mm; font-weight: 700; }
+    background: linear-gradient(135deg, var(--accent), var(--accent-2)); margin-bottom: 4.5mm; }
+  aside h3 { font-size: 7.6pt; letter-spacing: .14em; text-transform: uppercase; color: #7fb0ff; margin: 4.4mm 0 2.2mm; font-weight: 700; }
   aside h3:first-of-type { margin-top: 0; }
   .contact li { list-style: none; display: grid; grid-template-columns: 4mm 1fr; gap: 2mm; align-items: start; margin-bottom: 2.1mm; font-size: 8pt; word-break: break-word; }
   .contact svg { width: 3.4mm; height: 3.4mm; margin-top: .4mm; color: #7fb0ff; }
   .edu b { display: block; font-size: 8.6pt; color: #fff; }
   .edu p { font-size: 7.9pt; color: #b8c4dc; margin-top: .6mm; }
-  .skill-group { margin-bottom: 2.8mm; }
+  .skill-group { margin-bottom: 2.2mm; }
   .skill-group b { display: block; font-size: 8pt; color: #fff; margin-bottom: 1.2mm; }
   .chips { display: flex; flex-wrap: wrap; gap: 1.2mm; }
   .chips span { font-size: 7.2pt; padding: .55mm 1.8mm; border-radius: 1.5mm; background: rgba(127,176,255,.14); color: #dbe7ff; }
-  .acts { list-style: none; display: grid; gap: 1.9mm; }
+  .acts { list-style: none; display: grid; gap: 1.5mm; }
   .acts li { font-size: 7.8pt; color: #b8c4dc; line-height: 1.35; padding-left: 2.6mm; border-left: .5mm solid #3b82f6; }
   .acts li b { display: block; color: #fff; font-size: 8pt; font-weight: 600; }
+  .acts li .gold { color: #fbbf24; font-weight: 600; }
 
   /* Main */
   main { padding: 12mm 11mm 9mm 10mm; }
@@ -129,9 +130,10 @@
 
     <h3>Leadership &amp; Activities</h3>
     <ul class="acts">
+      <li><b>PSU Low Carbon Challenge 2026</b><span class="gold">Winner · 1st place</span></li>
       <li><b>Shopee Case Competition 2026</b>Participant</li>
       <li><b>TACC 2026</b>Participant</li>
-      <li><b>ICPC Asia Bangkok Regional 2025</b>Head of Welfare</li>
+      <li><b>ICPC Asia Bangkok 2025</b>Head of Welfare</li>
       <li><b>CEDT Guild Building 2025</b>Guild Master</li>
       <li><b>CEDT Innovation Summit 2025</b>Head of Welfare</li>
       <li><b>CEDT Ovenbreak 2025</b>Welfare Staff</li>
@@ -143,7 +145,7 @@
     <header>
       <h1>Patcharapon <span>Srisuwan</span></h1>
       <div class="role">Business &amp; Data Analyst · Full-stack Developer</div>
-      <p>Third-year Computer Engineering student who combines business analysis, data analysis and hands-on software development. Analyzed national card-payment data at the Bank of Thailand, gathered client requirements and built Tableau dashboards at The Red Carbon, and runs an online store backed by a self-built order-management system.</p>
+      <p>Third-year Computer Engineering student who combines business analysis, data analysis and hands-on software development. Analyzed national card-payment data at the Bank of Thailand, gathered client requirements and built Tableau dashboards at The Red Carbon, and runs an online store backed by a self-built order-management system. Won first place at the PSU Low Carbon Challenge 2026.</p>
     </header>
 
     <section>
@@ -180,6 +182,13 @@
     <section>
       <h2>Projects</h2>
       <div class="item">
+        <div class="item-top"><h4>LoopLard · <span class="org">Winner, PSU Low Carbon Challenge 2026</span></h4><span class="date">Nov 2026</span></div>
+        <ul class="b" style="margin-top:1.2mm">
+          <li>Designed, with a team of 4, a LINE OA points system that gets fresh-market vendors to sort scraps for an in-market biogas digester, replacing LPG for restaurants</li>
+          <li>Built a traceable carbon model (≈40 tCO₂e/yr for a 185 kg/day market) and a phased pilot plan with costs, funding and risks</li>
+        </ul>
+      </div>
+      <div class="item">
         <div class="item-top"><h4>Cocoa Supply Chain Databank · <span class="org">Senior Capstone</span></h4><span class="date">Jul 2026 – Present</span></div>
         <ul class="b" style="margin-top:1.2mm">
           <li>Adding a LINE OA AI chatbot (FastAPI, LiteLLM) so cocoa farmers can submit supply-chain data by chat</li>
@@ -199,12 +208,6 @@
           <li>Analyzed three years (2022–2024) of Bangkok Traffy Fondue complaints in Jupyter: report trends, tag frequency and seasonal flood peaks</li>
           <li>Found roads, drains and canals to be the issues most often reported with flooding, and measured how long flood reports take to resolve</li>
           <li>Mapped flood reports by subdistrict with choropleth and time-series heatmaps (GeoPandas, Folium); the notebooks became the Data Insight page of the team's Streamlit dashboard</li>
-        </ul>
-      </div>
-      <div class="item">
-        <div class="item-top"><h4>TACC 2026 · <span class="org">SCGJWD</span></h4><span class="date">2026</span></div>
-        <ul class="b" style="margin-top:1.2mm">
-          <li>Assessed SCGJWD's financial performance and logistics strategy through financial statement analysis</li>
         </ul>
       </div>
     </section>

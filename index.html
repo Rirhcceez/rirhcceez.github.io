@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Patcharapon Srisuwan</title>
-<meta name="description" content="Patcharapon Srisuwan — third-year CEDT student at Chulalongkorn University. Business analysis, data analysis and full-stack development; owner of an online motorcycle parts store." />
+<meta name="description" content="Patcharapon Srisuwan — third-year CEDT student at Chulalongkorn University, winner of the PSU Low Carbon Challenge 2026. Business analysis, data analysis and full-stack development; owner of an online motorcycle parts store." />
 <meta property="og:title" content="Patcharapon Srisuwan — Dev × Business" />
 <meta property="og:description" content="Full-stack developer and analyst building software that solves business problems." />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EPS%3C/text%3E%3C/svg%3E" />
@@ -248,6 +248,18 @@
   .act-list { list-style: none; display: grid; gap: 12px; }
   .act-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
   .act-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+  .act-list span.win { color: #b45309; background: rgba(245, 158, 11, 0.15); }
+  .badge-win { display: flex; width: fit-content; margin-top: 8px; color: #b45309; border-color: rgba(245, 158, 11, 0.45); background: rgba(245, 158, 11, 0.1); }
+  .badge-win svg { width: 14px; height: 14px; }
+  .stat-win { background: linear-gradient(135deg, #78350f, #b45309); border-color: transparent; color: #fff; }
+  .stat-win span { color: #fde68a; }
+  .win-vis { text-align: center; color: #fff; padding: 28px 16px; }
+  .win-medal { width: 76px; height: 76px; margin: 0 auto 14px; border-radius: 50%; display: grid; place-items: center; background: #fde68a; color: #78350f; box-shadow: 0 0 0 8px rgba(253, 230, 138, 0.25); }
+  .win-medal svg { width: 38px; height: 38px; }
+  .win-1 { font-size: 30px; font-weight: 800; letter-spacing: -0.02em; }
+  .win-2 { font-size: 14px; color: #fef3c7; margin-top: 2px; }
+  .win-flow { margin-top: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; align-items: center; font-size: 12px; font-weight: 600; color: #fef3c7; }
+  .win-flow span { background: rgba(255, 255, 255, 0.16); padding: 4px 10px; border-radius: 999px; color: #fff; }
   .act-list b { font-size: 15px; font-weight: 600; }
   .act-list span { flex: none; font-size: 13px; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 3px 10px; border-radius: 999px; }
   .s-card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 26px; }
@@ -372,6 +384,7 @@
     <div class="container hero-grid">
       <div>
         <span class="badge"><span class="dot"></span>Open to internships &amp; projects</span>
+        <a class="badge badge-win" href="#projects"><svg><use href="#i-trophy"/></svg>Winner · PSU Low Carbon Challenge 2026</a>
         <h1>Hi, I'm <span class="grad">Patcharapon</span><br />Srisuwan.</h1>
         <div class="role">I work as a <span class="typed" id="typed"></span><span class="caret"></span></div>
         <p class="lead">Third-year CEDT student at Chulalongkorn University. I combine <strong>business analysis, data analysis and hands-on software development</strong>, and I run my own online store on a system I built for it.</p>
@@ -402,7 +415,7 @@
     <div class="stats reveal">
       <div class="stat"><b data-count="2">0</b><span>Internships</span></div>
       <div class="stat"><b data-count="3">0</b><span>Marketplaces my store sells on</span></div>
-      <div class="stat"><b data-count="7">0</b><span>Projects</span></div>
+      <div class="stat stat-win"><b>1st</b><span>PSU Low Carbon Challenge 2026</span></div>
       <div class="stat"><b>Year 3</b><span>CEDT @ Chula</span></div>
     </div>
   </div>
@@ -418,7 +431,7 @@
         <div class="about-text reveal">
           <p>I'm a third-year <strong>Computer Engineering and Digital Technology (CEDT)</strong> student at <strong>Chulalongkorn University</strong>, working where business, data and software meet.</p>
           <p>Since 2024 I've run an <strong>online motorcycle parts store</strong> on Shopee, Lazada and TikTok Shop. To keep up with orders, I built <strong>MTMS</strong>, an in-house system that merges orders from all three platforms into daily order and shipping reports. Running a real business is why I care about the problems behind the code.</p>
-          <p>I've brought the same mindset to internships as a <strong>Data Analyst at the Bank of Thailand</strong> and a <strong>Business Analyst at The Red Carbon</strong>, and to case competitions such as the Shopee Case Competition and TACC.</p>
+          <p>I've brought the same mindset to internships as a <strong>Data Analyst at the Bank of Thailand</strong> and a <strong>Business Analyst at The Red Carbon</strong>, and to case competitions: my team <strong>won first place at the PSU Low Carbon Challenge 2026</strong>.</p>
         </div>
         <div class="pillars">
           <div class="pillar reveal"><div class="ico"><svg><use href="#i-code"/></svg></div><div><h3>Build</h3><p>Full-stack apps, APIs and chatbots with FastAPI, React, Next.js, PostgreSQL and the LINE Messaging API.</p></div></div>
@@ -502,7 +515,30 @@
         <button class="filter" data-f="hw">Hardware</button>
       </div>
       <div class="projects">
-        <article class="p-card featured reveal" data-cat="dev biz">
+        <article class="p-card featured reveal" data-cat="biz data" data-featured="1">
+          <div class="p-visual" style="background:linear-gradient(135deg,#78350f,#b45309 55%,#f59e0b)">
+            <div class="win-vis" aria-hidden="true">
+              <div class="win-medal"><svg><use href="#i-trophy"/></svg></div>
+              <div class="win-1">1st place</div>
+              <div class="win-2">PSU Low Carbon Challenge 2026</div>
+              <div class="win-flow"><span>Sort</span>→<span>Points</span>→<span>Biogas</span>→<span>Cooking gas</span></div>
+            </div>
+          </div>
+          <div class="p-body">
+            <div class="p-kicker"><span class="cat">Winner · Grand Final, 28 Nov 2026</span><span class="private"><svg><use href="#i-users"/></svg>Team of 4</span></div>
+            <h3>LoopLard</h3>
+            <p>A points system that gets fresh-market vendors to sort fruit and vegetable scraps, which are turned into biogas used inside the same market. First place at the PSU Low Carbon Challenge 2026, Process &amp; System track.</p>
+            <ul>
+              <li>Vendors sort scraps into QR bins, get weighed and graded, and earn points in LINE OA</li>
+              <li>Scraps go to a biogas digester in the market; restaurants cook with the gas instead of LPG</li>
+              <li>Base case for a 1-rai market: 185 kg of scraps a day and about 40 tCO₂e saved a year (model estimate)</li>
+              <li>Traceable carbon calculation and a phased pilot plan with costs, funding and risks</li>
+            </ul>
+            <div class="p-foot"><div class="tags" style="margin:0"><span class="tag">Business Model</span><span class="tag">Carbon Accounting</span><span class="tag">LINE OA</span><span class="tag">Pitching</span></div></div>
+          </div>
+        </article>
+
+        <article class="p-card featured reveal" data-cat="dev biz" data-featured="1">
           <div class="p-visual">
             <div class="mock" aria-hidden="true">
               <div class="mock-top"><i></i><i></i><i></i></div>
@@ -625,7 +661,7 @@
         </div>
         <div class="s-card reveal">
           <h3><span class="ico"><svg><use href="#i-brief"/></svg></span>Business</h3>
-          <div class="chips"><span class="chip">Requirement Gathering</span><span class="chip">Business Case Analysis</span><span class="chip">Financial Statement Analysis</span><span class="chip">Market Research</span><span class="chip">Presentation</span><span class="chip">E-commerce</span><span class="chip">Shopee</span><span class="chip">Lazada</span><span class="chip">TikTok Shop</span></div>
+          <div class="chips"><span class="chip">Requirement Gathering</span><span class="chip">Business Case Analysis</span><span class="chip">Financial Statement Analysis</span><span class="chip">Market Research</span><span class="chip">Carbon Accounting</span><span class="chip">Presentation</span><span class="chip">E-commerce</span><span class="chip">Shopee</span><span class="chip">Lazada</span><span class="chip">TikTok Shop</span></div>
         </div>
         <div class="s-card reveal">
           <h3><span class="ico"><svg><use href="#i-code"/></svg></span>Development</h3>
@@ -648,8 +684,9 @@
       </div>
       <div class="acts">
         <div class="s-card reveal">
-          <h3><span class="ico"><svg><use href="#i-trophy"/></svg></span>Case competitions</h3>
+          <h3><span class="ico"><svg><use href="#i-trophy"/></svg></span>Competitions</h3>
           <ul class="act-list">
+            <li><b>PSU Low Carbon Challenge 2026</b><span class="win">Winner</span></li>
             <li><b>Shopee Case Competition 2026</b><span>Participant</span></li>
             <li><b>Thailand Accounting Case Competition (TACC) 2026</b><span>Participant</span></li>
           </ul>
@@ -774,6 +811,7 @@
     ['  - <span class="s">Data Analyst @ Bank of Thailand</span>'],
     ['  - <span class="s">Business Analyst @ The Red Carbon</span>'],
     ['<span class="k">stack</span>: [<span class="s">FastAPI</span>, <span class="s">PostgreSQL</span>, <span class="s">React</span>, <span class="s">pandas</span>]'],
+    ['<span class="k">award</span>: <span class="s">1st, PSU Low Carbon Challenge 2026</span>'],
     ['<span class="k">focus</span>: <span class="s">dev × data × business</span>'],
     ['<span class="k">open_to_work</span>: <span class="n">true</span>']
   ];
@@ -811,7 +849,7 @@
     cards.forEach(c => {
       const show = f === "all" || c.dataset.cat.split(" ").includes(f);
       c.classList.toggle("hide", !show);
-      c.classList.toggle("featured", show && c.querySelector(".mock") && f === "all");
+      c.classList.toggle("featured", show && !!c.dataset.featured && f === "all");
     });
   }));
 
